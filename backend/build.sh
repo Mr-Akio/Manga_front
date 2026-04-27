@@ -7,3 +7,5 @@ pip install -r requirements.txt
 python manage.py collectstatic --no-input
 python manage.py migrate
 
+export DJANGO_SUPERUSER_PASSWORD="Manga1234"
+python manage.py createsuperuser --noinput --username "admin" --email "admin@example.com" || echo "Superuser already exists"
